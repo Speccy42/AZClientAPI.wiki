@@ -1,4 +1,3 @@
-## Intégration des inventaires transparents
 Pour ajouter l'effet de transparence, vous devez ajouter ``PacketWindow.customWindow(player)`` comme dans l'exemple.
 #### Exemple d'utilisation
 ```java
