@@ -31,7 +31,6 @@ Permet de changer l'environnement du monde d'un joueur.
 ```java
 PacketWorldEnv.setWorldEnv(Player player, PLSPWorldEnv env)
 ```
->PLSPWorldEnv: `NETHER` , `NORMAL` or `THE_END`
 
 ***
 
@@ -41,4 +40,40 @@ Permet de changer la vignette d'un joueur (les contours colorés sur l'écran).
 PacketVignette.setVignette(Player player, Integer red, Integer green, Integer blue)
 PacketVignette.resetVignette(Player player)
 ```
->RGB Format: [RGB Color Codes](https://htmlcolorcodes.com/fr/)
+
+***
+
+# PacketPlayerModel
+Permet de changer le modèle d'un joueur (pour l'afficher comme étant un zombie par exemple).
+```java
+PacketPlayerModel.setPlayerModel(Player player, PLSPPlayerModel entity)
+PacketPlayerModel.resetPlayerModel(Player player)
+```
+
+***
+
+# PacketEntityMeta 
+## Taille du joueur
+  Permet de changer la taille d'un joueur (Hitbox et item en main pris en charge).
+  ```java
+  PacketEntityMeta.setPlayerScale(Player player, Float BboxH, Float BboxW, Float RenderD, Float RenderH, Float RenderW, Boolean ScaleItems)
+  PacketEntityMeta.resetPlayerScale(Player player)
+  ```
+## Opacité du joueur
+  Permet de changer l'opacité d'un joueur.
+  ```java
+  PacketEntityMeta.setPlayerOpacity(Player player, Float opacity)
+  PacketEntityMeta.setNameTagOpacity(Player player, Float opacity)
+  PacketEntityMeta.setSneakNameTagOpacity(Player player, Float opacity)
+  
+  PacketEntityMeta.resetPlayerOpacity(Player player)
+  PacketEntityMeta.resetNameTagOpacity(Player player)
+  PacketEntityMeta.resetSneakNameTagOpacity(Player player)
+  ```
+## Tag du joueur
+  Permet de personnaliser les tags au dessus de la tête.
+  ```java
+  PacketEntityMeta.setNameTag(Player player, String tag)
+  PacketEntityMeta.setSubTag(Player player, String tag)
+  PacketEntityMeta.setSupTag(Player player, String tag)
+  ```
