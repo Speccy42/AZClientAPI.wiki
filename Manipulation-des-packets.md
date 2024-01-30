@@ -1,15 +1,17 @@
-## AllPacketReset
+# AllPacketReset
 Permet d'annuler toutes les modifications faites par les autres packets.
 ```java
 AllPacketReset.reset(Player player)
 ```
 
-## PacketConfFlag
+***
+
+# PacketConfFlag
 Permet de modifier certains comportements.
 ```java
 PacketConfFlag.setFlag(Player player, PLSPConfFlag flag, Boolean enabled)
 ```
-### Liste des comportements (flag)
+### Liste des comportements
  * "attack_cooldown" (défaut: on) - Activer/Désactiver le cooldown des attaques.
  * "player_push" (défaut: on) - Activer/Désactiver le fait que les joueurs se poussent entre eux.
  * "large_hitbox" (défaut: off) - Activer/Désactiver les hitboxs larges (comme en 1.8).
@@ -21,3 +23,22 @@ PacketConfFlag.setFlag(Player player, PLSPConfFlag flag, Boolean enabled)
  * "sidebar_scores" (défaut: on) - Activer/Désactiver les scores dans la sidebar du scoreboard (les nombres en rouge).
  * "smooth_experience_bar" (défaut: off) - Activer/Désactiver l'animation lissée de la barre d'expérience.
  * "sort_tab_list_by_names" (défaut: off) - Activer/Désactiver le trie de la tab-list en fonction du display-name des joueurs.
+
+***
+
+# PacketWorldEnv
+Permet de changer l'environnement du monde d'un joueur.
+```java
+PacketWorldEnv.setWorldEnv(Player player, PLSPWorldEnv env)
+```
+>PLSPWorldEnv: `NETHER` , `NORMAL` or `THE_END`
+
+***
+
+# PacketVignette
+Permet de changer la vignette d'un joueur (les contours colorés sur l'écran).
+```java
+PacketVignette.setVignette(Player player, Integer red, Integer green, Integer blue)
+PacketVignette.resetVignette(Player player)
+```
+>RGB Format: [RGB Color Codes](https://htmlcolorcodes.com/fr/)
