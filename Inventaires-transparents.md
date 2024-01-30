@@ -1,6 +1,6 @@
 Pour afficher un menu transparent, vous devez ajouter `PacketWindow.newWindow(player)` avant de l'ouvrir.
 
-Sans cette ajout, le menu sera affiché sans modification (comme un coffre).
+Si vous souhaitez faire un menu sans modification, ouvrez-le normalement sans cet ajout.
 ### Exemple d'utilisation
 ```java
 Inventory inv = Bukkit.createInventory(null, 9, "Exemple");
