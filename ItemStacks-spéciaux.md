@@ -18,5 +18,20 @@ public class Exemple {
 
         player.getInventory().setItem(4, apple.getItemStack());
     }
+
+    private void customItem2(Player player) {
+        AZItem apple = new AZItem(new ItemStack(Material.APPLE));
+        apple.addPacDisplay(new AZItem.PacDisplay()
+                .setSprite(Sprite.EMOJI)
+                .setSpriteData("\uEEEE\uD83D\uDC41")
+                .setChilds(new AZItem.PacDisplayChild()
+                        .setMaterial(Material.APPLE)
+                        .setCount(1)
+                        .setPactifyDisplay(new AZItem.PacDisplay()
+                                .setScale(1.2F)
+                                .setZIndex(-1.0F))));
+
+        player.getInventory().setItem(4, apple.getItemStack());
+    }
 }
 ````
