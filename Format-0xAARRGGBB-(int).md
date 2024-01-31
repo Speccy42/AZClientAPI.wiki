@@ -5,20 +5,22 @@ Pour récupérer une couleur **int** au format `0xAARRGGBB`, vous devez utiliser
 
 **Exemple d'utilisation**
 ```java
-import fr.speccy.azclientapi.bukkit.AZPlayer;
-import org.bukkit.Bukkit;
-import org.bukkit.ChatColor;
+import fr.speccy.azclientapi.bukkit.AZManager;
+import fr.thebatteur.items.AZItem;
+import org.bukkit.Material;
 import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
 
 public class Exemple {
 
-    private void hasLauncher(Player player) {
-        // Boolean hasAZLauncher = AZPlayer.hasAZLauncher(player);
-        // hasAZLauncher return true/false
-        
-        Bukkit.broadcastMessage(ChatColor.YELLOW + "Player " + player.getName() + " is "
-                + (AZPlayer.hasAZLauncher(player) ? ChatColor.GREEN + "using" : ChatColor.RED + "not using")
-                + ChatColor.YELLOW + " the AZ Launcher");
+    private void customColor(Player player) {
+        int color = AZManager.getColor("#4287f5");
+        // color = -12417035 (Blue color)
+
+        AZItem apple = new AZItem(new ItemStack(Material.APPLE));
+        apple.addPacDisplay(new AZItem.PacDisplay().setColor(color));
+
+        player.getInventory().setItem(4, apple.getItemStack());
     }
 }
 ```
