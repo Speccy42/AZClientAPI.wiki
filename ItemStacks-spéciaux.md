@@ -14,13 +14,24 @@ import org.bukkit.inventory.ItemStack;
 public class Exemple {
 
     private void customItem(Player player) {
+        int color = AZManager.getColor("#4287f5");
+        // color = -12417035 (Blue sword item)
+
+        AZItem iron_sword = new AZItem(new ItemStack(Material.IRON_SWORD));
+        iron_sword.addPacDisplay(new AZItem.PacDisplay().setColor(color))
+                .addPacRender(new AZItem.PacRender().setColor(color));
+
+        player.getInventory().setItem(4, iron_sword.getItemStack());
+    }
+
+    private void customItem1(Player player) {
         AZItem apple = new AZItem(new ItemStack(Material.APPLE));
         apple.addPacDisplay(new AZItem.PacDisplay().setSprite(Sprite.EMOJI).setSpriteData("\uEEEE\uD83D\uDC41"));
 
         player.getInventory().setItem(4, apple.getItemStack());
     }
 
-    private void customItem(Player player) {
+    private void customItem3(Player player) {
         AZItem apple = new AZItem(new ItemStack(Material.APPLE));
         apple.addPacDisplay(new AZItem.PacDisplay()
                 .setSprite(Sprite.EMOJI)
