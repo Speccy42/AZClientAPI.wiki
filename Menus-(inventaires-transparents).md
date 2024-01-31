@@ -1,4 +1,7 @@
-Pour afficher un inventaire comme un menu, il faut l'ouvrir avec `PacketWindow.openInventory(Player player, Inventory inventory);`
+Pour afficher un inventaire comme un menu, il faut l'ouvrir avec :
+- `PacketWindow.openInventory(Player player, Inventory inventory);`
+
+***
 
 **Exemple d'utilisation:**
 ```java
