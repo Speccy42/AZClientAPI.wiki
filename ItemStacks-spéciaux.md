@@ -13,7 +13,7 @@ import org.bukkit.inventory.ItemStack;
 
 public class Exemple {
 
-    private void customItem(Player player) {
+    private void customItem1(Player player) {
         int color = AZManager.getColor("#4287f5");
         // color = -12417035 (Blue sword item)
 
@@ -24,7 +24,7 @@ public class Exemple {
         player.getInventory().setItem(4, iron_sword.getItemStack());
     }
 
-    private void customItem1(Player player) {
+    private void customItem2(Player player) {
         AZItem apple = new AZItem(new ItemStack(Material.APPLE));
         apple.addPacDisplay(new AZItem.PacDisplay().setSprite(Sprite.EMOJI).setSpriteData("\uEEEE\uD83D\uDC41"));
 
