@@ -20,4 +20,3 @@ public class Exemple {
     }
 }
 ````
-![](https://ibb.co/34Hwyr9)
