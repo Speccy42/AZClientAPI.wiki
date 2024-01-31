@@ -17,8 +17,8 @@ public class Exemple {
         int color = AZManager.getColor("#4287f5");
         // color = -12417035 (Blue color)
 
-        AZItem apple = new AZItem(new ItemStack(Material.APPLE));
-        apple.addPacDisplay(new AZItem.PacDisplay().setColor(color));
+        AZItem apple = new AZItem(new ItemStack(Material.IRON_SWORD));
+        apple.addPacRender(new AZItem.PacRender().setColor(color));
 
         player.getInventory().setItem(4, apple.getItemStack());
     }
