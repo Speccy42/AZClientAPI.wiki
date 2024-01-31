@@ -3,7 +3,7 @@ Pour afficher un inventaire comme un menu, il faut l'ouvrir avec :
 
 ***
 
-**Exemple d'utilisation:**
+**Exemple d'utilisation**
 ```java
 import fr.speccy.azclientapi.bukkit.packets.PacketWindow;
 import org.bukkit.Bukkit;
