@@ -17,11 +17,11 @@ public class Exemple {
         int color = AZManager.getColor("#4287f5");
         // color = -12417035 (Blue color)
 
-        AZItem apple = new AZItem(new ItemStack(Material.IRON_SWORD));
-        apple.addPacDisplay(new AZItem.PacDisplay().setColor(color))
+        AZItem iron_sword = new AZItem(new ItemStack(Material.IRON_SWORD));
+        iron_sword.addPacDisplay(new AZItem.PacDisplay().setColor(color))
                 .addPacRender(new AZItem.PacRender().setColor(color));
 
-        player.getInventory().setItem(4, apple.getItemStack());
+        player.getInventory().setItem(4, iron_sword.getItemStack());
     }
 }
 ```
