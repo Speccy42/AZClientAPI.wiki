@@ -1,5 +1,9 @@
-# AllPacketReset
-Permet d'annuler toutes les modifications faites par les autres packets.
+Le PLSP (Pactify Launcher Simple Protocol) permet de communiquer avec le AZ launcher.
+
+***
+
+### 1. AllPacketReset
+Pour annuler toutes les modifications faites par les autres packets.
 ```java
 AllPacketReset.reset(Player player)
 ```
