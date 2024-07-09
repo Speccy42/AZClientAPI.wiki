@@ -1,3 +1,3 @@
 Welcome to the AZClientAPI wiki!
 
-Documentation complète avec des exemples en français.
+Last update : Feb 28, 2024 (Not up to date!)
